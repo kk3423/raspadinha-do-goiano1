@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+mega-raspadinha.com	TRUE	/	FALSE	1999999999	PHPSESSID	vtt4p2rq5br6u6erftuc8hqtcb
+mega-raspadinha.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+
